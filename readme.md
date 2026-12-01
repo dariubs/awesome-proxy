@@ -28,6 +28,7 @@ Sponsored By: <a href="https://altern.ai">Altern, List of AI tools and resources
 - [HTTP/HTTPS Proxy](#httphttps-proxy-http-tunnel)
 - [FTP Proxy](#ftp-proxy)
 - [DNS Proxy](#dns-proxy)
+- [Proxy Testing Tools](#proxy-testing-tools)
 
 ## What is
 
@@ -129,3 +130,10 @@ Sponsored By: <a href="https://altern.ai">Altern, List of AI tools and resources
 ### Popular DNS Proxy servers
 
 - [dnsmasq](http://www.thekelleys.org.uk/dnsmasq/doc.html)
+
+## Proxy Testing Tools
+
+Tools to check whether a proxy works and what it exposes.
+
+- [ProxyBroker](https://github.com/constverum/ProxyBroker) - Finds public proxies and checks them for type, anonymity level and latency.
+- [proxy-probe](https://github.com/proxies-vision/proxy-probe) - CLI that checks HTTP and SOCKS5 proxies (exit IP, location, latency, rotation) and explains in plain words why a proxy fails.
