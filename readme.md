@@ -116,6 +116,10 @@ Sponsored By: <a href="https://altern.ai">Altern, List of AI tools and resources
 - [OpenProxy](https://github.com/trimstray/OpenProxy)
 - [Privoxy](http://www.privoxy.org/)
 
+### Discovery and verification
+
+- [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) - Finds free HTTP and SOCKS proxy candidates from public feeds and verifies which ones reach the services you choose.
+
 ## FTP Proxy
 
 ### Popular Implementations of FTP Proxy
