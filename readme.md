@@ -113,6 +113,7 @@ Sponsored By: <a href="https://altern.ai">Altern, List of AI tools and resources
 - [XX-Net](https://github.com/XX-net/XX-Net) - a web proxy tool
 - [Tinyproxy](https://tinyproxy.github.io/) - lightweight http(s) proxy daemon
 - [mitmproxy](https://mitmproxy.org/) - mitmproxy is a free and open source interactive HTTPS proxy.
+- [ProxyDude](https://github.com/hasanalsehlawi/ProxyDude) - Open-source macOS HTTP/HTTPS debugging proxy with a Rust core.
 - [OpenProxy](https://github.com/trimstray/OpenProxy)
 - [Privoxy](http://www.privoxy.org/)
 
